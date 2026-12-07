@@ -3240,3 +3240,15 @@ box-shadow:0 0 15px rgba(211, 211,211,0.477);
         animation: none !important;
     }
 }
+
+/* 3D grid without the featured photo: two clips side by side */
+@media screen and (min-width: 901px){
+    .showcase-3d{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+    }
+    .showcase-3d .showcase-item{
+        min-height: 0;
+        height: 560px;
+    }
+}
