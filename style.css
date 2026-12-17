@@ -3252,3 +3252,34 @@ box-shadow:0 0 15px rgba(211, 211,211,0.477);
         height: 560px;
     }
 }
+
+/* Graduation card: two photos beside the gold icon and text */
+.award-photos{
+    display: flex;
+    gap: 12px;
+    flex: none;
+}
+.award-card-grad .award-photo{
+    width: 150px;
+    aspect-ratio: 986 / 1080;
+    object-position: 50% 40%;
+}
+@media screen and (max-width: 700px){
+    .award-card-grad{
+        flex-wrap: wrap;
+        padding: 24px;
+        gap: 18px;
+    }
+    .award-card-grad .award-photos{
+        width: 100%;
+    }
+    .award-card-grad{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .award-card-grad .award-photo{
+        flex: 1 1 0;
+        width: 0;
+        min-width: 0;
+    }
+}
