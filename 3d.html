@@ -114,25 +114,25 @@
                 <figure class="type-card reveal">
                     <model-viewer src="media/models/pelvis-gynaecoid.glb" alt="3D model of a gynaecoid pelvis"
                         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.72" field-of-view="28deg" interaction-prompt="none"></model-viewer>
+                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.9" field-of-view="28deg" interaction-prompt="none"></model-viewer>
                     <figcaption><h3>Gynaecoid</h3><p>Round inlet. The typical female pelvis.</p></figcaption>
                 </figure>
                 <figure class="type-card reveal">
                     <model-viewer src="media/models/pelvis-anthropoid.glb" alt="3D model of an anthropoid pelvis"
                         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.72" field-of-view="28deg" interaction-prompt="none"></model-viewer>
+                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.9" field-of-view="28deg" interaction-prompt="none"></model-viewer>
                     <figcaption><h3>Anthropoid</h3><p>Long oval, front to back.</p></figcaption>
                 </figure>
                 <figure class="type-card reveal">
                     <model-viewer src="media/models/pelvis-platypelloid.glb" alt="3D model of a platypelloid pelvis"
                         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.72" field-of-view="28deg" interaction-prompt="none"></model-viewer>
+                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.9" field-of-view="28deg" interaction-prompt="none"></model-viewer>
                     <figcaption><h3>Platypelloid</h3><p>Flat oval, side to side.</p></figcaption>
                 </figure>
                 <figure class="type-card reveal">
                     <model-viewer src="media/models/pelvis-android.glb" alt="3D model of an android pelvis"
                         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.72" field-of-view="28deg" interaction-prompt="none"></model-viewer>
+                        camera-orbit="0deg 35deg auto" environment-image="neutral" tone-mapping="aces" shadow-intensity="1" shadow-softness="0.8" exposure="0.9" field-of-view="28deg" interaction-prompt="none"></model-viewer>
                     <figcaption><h3>Android</h3><p>Heart shaped. The typical male pelvis.</p></figcaption>
                 </figure>
             </div>
@@ -153,19 +153,6 @@
             </div>
         </footer>
     </div>
-
-    <!-- Give the bone a warmer, less white tone once each model has loaded -->
-    <script>
-        document.querySelectorAll('.type-card model-viewer').forEach(function (mv) {
-            mv.addEventListener('load', function () {
-                mv.model.materials.forEach(function (m) {
-                    m.pbrMetallicRoughness.setBaseColorFactor([0.72, 0.66, 0.55, 1]);
-                    m.pbrMetallicRoughness.setRoughnessFactor(0.75);
-                    m.pbrMetallicRoughness.setMetallicFactor(0);
-                });
-            });
-        });
-    </script>
 
     <!-- Visitor counter (GoatCounter: privacy friendly, no cookies) -->
     <script data-goatcounter="https://gerico.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
