@@ -3283,3 +3283,108 @@ box-shadow:0 0 15px rgba(211, 211,211,0.477);
         min-width: 0;
     }
 }
+
+.fusion-wide{
+    width: 100%;
+    max-width: 1100px;
+    margin: 22px auto 0;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(114,161,222,0.25);
+    background: #0f1722;
+}
+.fusion-wide video{
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.fusion-wide figcaption{
+    padding: 14px 20px 20px;
+}
+.fusion-wide h3{ font-size: 1.2rem; margin-bottom: 4px; }
+.fusion-wide p{ color: #b9c0cc; font-size: 0.92rem; }
+
+/* "Discover more" button under the 3D section */
+.more-3d{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* ===== 3D Work page ===== */
+.page-3d-top{
+    padding-top: 140px;
+}
+.types-head{
+    text-align: center;
+    margin: 70px auto 24px;
+}
+.types-head h2{
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+.types-head p{
+    color: #9aa3b5;
+    font-size: 0.95rem;
+}
+.types-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.type-card{
+    background: #0e111a;
+    border: 1px solid rgba(114,161,222,0.25);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0;
+}
+.type-card model-viewer{
+    width: 100%;
+    height: 360px;
+    background: #0e111a;
+    --poster-color: transparent;
+}
+.type-card figcaption{
+    padding: 14px 20px 20px;
+}
+.type-card h3{
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+.type-card p{
+    color: #b9c0cc;
+    font-size: 0.92rem;
+}
+.model-credit{
+    max-width: 1100px;
+    margin: 24px auto 0;
+    font-size: 0.8rem;
+    color: #8a93a5;
+    text-align: center;
+}
+.model-credit a{
+    color: #9fbde6;
+}
+@media screen and (max-width: 700px){
+    .types-grid{
+        grid-template-columns: 1fr;
+    }
+    .type-card model-viewer{
+        height: 300px;
+    }
+    .page-3d-top{
+        padding-top: 110px;
+    }
+}
+/* A grid row with a single card: centre it */
+@media screen and (min-width: 901px){
+    .showcase-3d:has(> .showcase-item:only-child){
+        grid-template-columns: minmax(0, 540px);
+        justify-content: center;
+    }
+}

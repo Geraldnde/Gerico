@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Work | Gerald (Gerico)</title>
+    <meta name="description" content="3D characters and medical visualisation by Gerald (Gerico): character studies, a term pregnancy model and interactive 3D models of the human pelvis.">
+    <link rel="canonical" href="https://gerico.netlify.app/3d.html">
+    <meta property="og:title" content="3D Work | Gerald (Gerico)">
+    <meta property="og:url" content="https://gerico.netlify.app/3d.html">
+    <meta property="og:image" content="https://gerico.netlify.app/media/pelvis-fusion-poster.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="images/Geri_code.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- 3D viewer: lets visitors drag to rotate and pinch or scroll to zoom -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <div class="container" id="home">
+        <video class="back-vid" loop autoplay muted playsinline src="videos/galaxy.mp4" aria-hidden="true"></video>
+
+        <header>
+            <a class="left" href="index.html" aria-label="Back to the home page">
+                <img src="images/Geri_code.jpeg" alt="Gerico logo">
+                <h2><span style="color:#72a1de">Ger</span>ico</h2>
+            </a>
+            <a class="header-contact" href="index.html#three-d"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to home</a>
+        </header>
+
+        <!-- =====================================
+             CHARACTERS
+        ===================================== -->
+        <section class="feature-section page-3d-top" id="characters">
+            <h1 class="section-title reveal">3D <span class="gradient">Characters</span></h1>
+            <p class="section-subtitle reveal">Character studies, from modelling to real-time animation.</p>
+
+            <div class="showcase-grid showcase-3d">
+                <figure class="showcase-item showcase-talking reveal">
+                    <video src="media/diana-talking.mp4?v=lorena" poster="media/diana-talking-poster.jpg?v=lorena"
+                        controls playsinline preload="metadata"
+                        aria-label="The Diana-inspired character speaking a short line"></video>
+                    <figcaption>
+                        <h3>Real-time Animation</h3>
+                        <p>Speech and facial expression.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="showcase-item showcase-turntable-item reveal">
+                    <video src="media/diana-turntable-hq.mp4" poster="media/diana-turntable-hq-poster.jpg"
+                        autoplay muted loop playsinline preload="metadata"
+                        aria-label="Diana-inspired character turning a full circle"></video>
+                    <figcaption>
+                        <span class="tag">Work in progress</span>
+                        <h3>Diana: a character study</h3>
+                        <p>Inspired by Princess Diana.</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <div class="showcase-grid showcase-3d">
+                <figure class="showcase-item showcase-turntable-item reveal" style="background: #4f535c;">
+                    <video src="media/gerald-scrubs-turntable.mp4" poster="media/gerald-scrubs-turntable-poster.jpg"
+                        autoplay muted loop playsinline preload="metadata" style="background: #4f535c;"
+                        aria-label="3D self-portrait of Gerald in scrubs turning a full circle"></video>
+                    <figcaption>
+                        <h3>Self-portrait in Scrubs</h3>
+                        <p>A full 360° turn.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- =====================================
+             MEDICAL VISUALISATION
+        ===================================== -->
+        <section class="feature-section" id="medical">
+            <h1 class="section-title reveal">Medical <span class="gradient">Visualisation</span></h1>
+            <p class="section-subtitle reveal">3D anatomy for teaching midwifery and nursing.</p>
+
+            <div class="showcase-grid showcase-3d">
+                <figure class="showcase-item showcase-turntable-item reveal" style="background: #0e111a;">
+                    <video src="media/pregnancy-turntable.mp4?v=v06" poster="media/pregnancy-turntable-poster.jpg?v=v06"
+                        autoplay muted loop playsinline preload="metadata" style="background: #0e111a;"
+                        aria-label="3D anatomy model of a term pregnancy turning a full circle"></video>
+                    <figcaption>
+                        <h3>Term Pregnancy Model</h3>
+                        <p>A full 360° turn.</p>
+                    </figcaption>
+                </figure>
+
+
+            </div>
+
+            <!-- Fusion animation, full width (landscape video) -->
+            <figure class="fusion-wide reveal">
+                <video src="media/pelvis-fusion.mp4" poster="media/pelvis-fusion-poster.jpg"
+                    autoplay muted loop playsinline preload="metadata"
+                    aria-label="Fifteen pelvic bones of a young girl fusing into the four bones of the adult pelvis"></video>
+                <figcaption>
+                    <h3>From 15 Bones to 4</h3>
+                    <p>How the pelvis fuses at puberty.</p>
+                </figcaption>
+            </figure>
+
+            <!-- Interactive pelvis types -->
+            <div class="types-head reveal">
+                <h2>The Four Types of Pelvis</h2>
+                <p><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Drag to rotate. Pinch or scroll to zoom.</p>
+            </div>
+
+            <div class="types-grid">
+                <figure class="type-card reveal">
+                    <model-viewer src="media/models/pelvis-gynaecoid.glb" alt="3D model of a gynaecoid pelvis"
+                        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+                        camera-orbit="0deg 35deg auto" shadow-intensity="0.6" exposure="1.05" interaction-prompt="none"></model-viewer>
+                    <figcaption><h3>Gynaecoid</h3><p>Round inlet. The typical female pelvis.</p></figcaption>
+                </figure>
+                <figure class="type-card reveal">
+                    <model-viewer src="media/models/pelvis-anthropoid.glb" alt="3D model of an anthropoid pelvis"
+                        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+                        camera-orbit="0deg 35deg auto" shadow-intensity="0.6" exposure="1.05" interaction-prompt="none"></model-viewer>
+                    <figcaption><h3>Anthropoid</h3><p>Long oval, front to back.</p></figcaption>
+                </figure>
+                <figure class="type-card reveal">
+                    <model-viewer src="media/models/pelvis-platypelloid.glb" alt="3D model of a platypelloid pelvis"
+                        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+                        camera-orbit="0deg 35deg auto" shadow-intensity="0.6" exposure="1.05" interaction-prompt="none"></model-viewer>
+                    <figcaption><h3>Platypelloid</h3><p>Flat oval, side to side.</p></figcaption>
+                </figure>
+                <figure class="type-card reveal">
+                    <model-viewer src="media/models/pelvis-android.glb" alt="3D model of an android pelvis"
+                        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+                        camera-orbit="0deg 35deg auto" shadow-intensity="0.6" exposure="1.05" interaction-prompt="none"></model-viewer>
+                    <figcaption><h3>Android</h3><p>Heart shaped. The typical male pelvis.</p></figcaption>
+                </figure>
+            </div>
+
+            <p class="model-credit reveal">The four types are illustrative shapes, adapted from
+                <a href="https://sketchfab.com/3d-models/female-human-pelvis-9c4180fe752e4340a2ea90d5a8ad2bf3" target="_blank" rel="noopener">"Female human pelvis" by tomomahoney</a>,
+                licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (modified).</p>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 Gerald (Gerico). All rights reserved.</p>
+            <div class="footer-icons">
+                <a href="https://www.linkedin.com/in/gericoco" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/gerico_arts" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.tiktok.com/@cheagerald" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com/chea.gerald" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                <a href="index.html" aria-label="Home"><i class="fa-solid fa-house" aria-hidden="true"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Visitor counter (GoatCounter: privacy friendly, no cookies) -->
+    <script data-goatcounter="https://gerico.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
